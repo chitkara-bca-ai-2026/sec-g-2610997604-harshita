@@ -1,0 +1,6 @@
+Lab Reflection:
+1. Approach: Created separate functions for each arithmetic operation and used a while loop with a list to store calculation history.
+2. Errors Faced:
+- Error 1: ZeroDivisionError when testing division and modulus by zero. Fix: Added an if condition to check if the second number is 0 before dividing.
+- Error 2: Numbers printed with .0 even for whole numbers. Fix: Added a helper function to convert whole floats into integers for cleaner output.
+3. Output: Tested all 8 menu options including default power and history view. Worked as expected.

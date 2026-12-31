@@ -1,0 +1,6 @@
+Lab Reflection:
+1. Approach: Used a nested dictionary with roll numbers as keys and lists for storing three subject marks, along with separate functions to add, search, and display records.
+2. Errors Faced:
+- Error 1: KeyError when searching for a roll number that was not in the dictionary. Fix: Used the .get() method to safely check if the student exists first.
+- Error 2: Average percentage showed too many decimal places. Fix: Formatted the output using :.2f inside the f-string.
+3. Output: Verified displaying all students, adding a new roll number, duplicate roll number error handling, and searching.
